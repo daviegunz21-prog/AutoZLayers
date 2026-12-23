@@ -1,3 +1,2 @@
 # {{ name }}
-
-Edit about.md to change this
+Automatically assigns layers to make your building life a little bit easier.
